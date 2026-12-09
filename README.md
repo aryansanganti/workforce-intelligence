@@ -2,7 +2,7 @@
 
 A team-built hackathon prototype for planning software delivery. It brings Jira tasks and GitHub activity into a shared view, then uses dependency data and AI-assisted suggestions to help plan work.
 
-**My contribution** · I worked on [Jira and GitHub data ingestion into MongoDB](https://github.com/aryansanganti/Datathon-2026/commit/31b293b77f5c0e19587a770e5f19aa2e136dc0b1) and the [voice interface and its backend](https://github.com/aryansanganti/Datathon-2026/commit/0ec59d62b9d8fb63aa4210b05cd300abbc0dbf60). The [merged task allocation PR](https://github.com/ritwikmohanty/SynthAI/pull/1) shows the allocation routes, Jira integration, and test scripts.
+**My contribution** · I worked on [Jira and GitHub data ingestion into MongoDB](https://github.com/aryansanganti/workforce-intelligence/commit/31b293b77f5c0e19587a770e5f19aa2e136dc0b1) and the [voice interface and its backend](https://github.com/aryansanganti/workforce-intelligence/commit/0ec59d62b9d8fb63aa4210b05cd300abbc0dbf60). The [merged task allocation PR](https://github.com/ritwikmohanty/SynthAI/pull/1) shows the allocation routes, Jira integration, and test scripts.
 
 **Walk through one workflow** · Import GitHub and Jira data, inspect task dependencies, and review a suggested assignment before creating or updating a Jira ticket. The integration scripts use configured services. Run them against a test Jira project and test database.
 
