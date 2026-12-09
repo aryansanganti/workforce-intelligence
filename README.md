@@ -408,6 +408,14 @@ python app.py
 
 ## Evaluation
 
+Run the allocation fixture from the repository root with Node.js 22:
+
+```sh
+node --test server/test/allocationPlanner.test.js
+```
+
+The fixture exercises the same planner as the API with synthetic tasks and user IDs. It checks priority and deadline ordering, role matching, rotation across eligible users, and missing Jira account mappings. It needs no Jira or database credentials.
+
 Evaluate allocation on a fixed set of tasks and compare suggestions with a manual baseline. Verify missing data, unavailable providers, and partial Jira failures separately. Any performance or productivity claim should include the dataset, baseline, sample size, and command needed to reproduce it.
 
 ## Security & Compliance
