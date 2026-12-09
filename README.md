@@ -1,10 +1,12 @@
-# AI-Driven Enterprise Delivery & Workforce Intelligence Platform
+# Workforce Intelligence
 
-> Transform raw engineering activity into actionable business intelligence for predictable delivery, optimized resource allocation, and data-driven decision-making.
+A team-built hackathon prototype for planning software delivery. It brings Jira tasks and GitHub activity into a shared view, then uses dependency data and AI-assisted suggestions to help plan work.
 
-## Overview
+**My contribution** · I worked on [Jira and GitHub data ingestion into MongoDB](https://github.com/aryansanganti/Datathon-2026/commit/31b293b77f5c0e19587a770e5f19aa2e136dc0b1) and the [voice interface and its backend](https://github.com/aryansanganti/Datathon-2026/commit/0ec59d62b9d8fb63aa4210b05cd300abbc0dbf60). The [merged task allocation PR](https://github.com/ritwikmohanty/SynthAI/pull/1) shows the allocation routes, Jira integration, and test scripts.
 
-An end-to-end AI-powered platform that bridges the gap between low-level technical signals (commits, tasks, tickets) and high-level business metrics (delivery health, cost efficiency, productivity, workforce utilization). Built for engineering leaders, product managers, HR, finance teams, and executives.
+**Walk through one workflow** · Import GitHub and Jira data, inspect task dependencies, and review a suggested assignment before creating or updating a Jira ticket. The integration scripts use configured services. Run them against a test Jira project and test database.
+
+This is a prototype. The repository provides no measured baseline for reductions in delays or allocation time.
 
 ## Core Capabilities
 
@@ -404,27 +406,9 @@ python app.py
    - Collaboration metrics
 4. Export report for appraisal meeting
 
-## Business Impact
+## Evaluation
 
-### **Predictable Delivery**
-- 40% reduction in missed deadlines through early delay detection
-- 60% improvement in sprint planning accuracy
-
-### **Cost Optimization**
-- 25% reduction in over-staffing through dynamic reallocation
-- Real-time CapEx/OpEx tracking prevents budget overruns
-
-### **Productivity Gains**
-- 30% faster task assignment with AI recommendations
-- 50% reduction in context-switching (voice assistant + auto-ticketing)
-
-### **Data-Driven HR**
-- Objective performance metrics replace subjective reviews
-- Proactive retention strategies based on stress/workload analytics
-
-### **Executive Visibility**
-- Real-time portfolio health across all projects
-- Engineering ROI measurement for investment decisions
+Evaluate allocation on a fixed set of tasks and compare suggestions with a manual baseline. Verify missing data, unavailable providers, and partial Jira failures separately. Any performance or productivity claim should include the dataset, baseline, sample size, and command needed to reproduce it.
 
 ## Security & Compliance
 
